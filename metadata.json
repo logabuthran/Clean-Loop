@@ -1,0 +1,6 @@
+{
+  "name": "CLEANLOOP — Smart Civic Issue Reporting Platform",
+  "description": "Greater Chennai Corporation Smart Civic Issue Reporting, Tracking, and Verified Before & After Resolution Platform.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
